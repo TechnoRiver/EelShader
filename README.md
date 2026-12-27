@@ -1,4 +1,4 @@
-# EelShader
+# Eel Shader
 
 ![Ten mottled eels swimming in a white pail of clear water, rendered by EelShader](docs/media/pail.png)
 
