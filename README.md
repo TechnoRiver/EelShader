@@ -2,7 +2,7 @@
 
 ![Ten mottled eels swimming in a white pail of clear water, rendered by EelShader](docs/media/pail.png)
 
-**This is not a video. The live app generates every pixel of the scene in real time using mathematical functions in GLSL. There isn't a single imported 3D polygon mesh, image texture, or precomputed geometry asset anywhere in the scene. Each eel is sculpted entirely from mathematical signed distance functions (SDFs).**
+> **This is not a video. The live app generates every pixel of the scene in real time using mathematical functions in GLSL. There isn't a single imported 3D polygon mesh, image texture, or precomputed geometry asset anywhere in the scene. Each eel is sculpted entirely from mathematical signed distance functions (SDFs).**
 
 Follow an eel as it turns along the wall of the pail, or switch to the overhead view to watch the school weave past one another. Change the length of the body, taper the tail or slow the swimming motion to see how each bend travels from head to tail.
 
