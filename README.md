@@ -52,3 +52,7 @@ PNG captures a clean frame. MP4 and WebM render silent clips frame by frame from
 - **mp4-muxer.js** and **webm-muxer.js** package browser-encoded video. Their MIT licenses are included alongside them.
 
 The motion is a kinematic approximation. At crowded settings, eels may briefly intersect. The water uses procedural waves and approximate transmission through the plastic, without a fluid simulation.
+
+## License
+
+EelShader is MIT licensed. See [LICENSE](LICENSE). The bundled mp4-muxer and webm-muxer scripts by Vanilagy keep their own MIT licenses, included alongside those scripts.
